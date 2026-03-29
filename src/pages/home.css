@@ -1,0 +1,239 @@
+/* Landing — SMART AGRI FARM (shared nav: components/site-nav.css) */
+.home {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #1f2937;
+}
+
+.home-section-title {
+  margin: 0 0 18px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2e7d32;
+  letter-spacing: 0.02em;
+}
+
+.home-body-text {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: #6b7280;
+}
+
+.home-hero {
+  flex: 0 0 auto;
+  background: linear-gradient(135deg, #43a047 0%, #2e7d32 55%, #1b5e20 100%);
+  padding: 72px 24px 88px;
+  text-align: center;
+}
+
+.home-hero__title {
+  margin: 0 0 20px;
+  font-size: clamp(1.75rem, 5vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #fff;
+  text-transform: uppercase;
+  line-height: 1.15;
+}
+
+.home-hero__subtitle {
+  margin: 0 auto 36px;
+  max-width: 640px;
+  font-size: clamp(0.95rem, 2vw, 1.1rem);
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.95);
+  font-weight: 500;
+}
+
+.home-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+.home-hero__btn {
+  display: inline-block;
+  padding: 14px 36px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 4px;
+  background: #e8e8e8;
+  color: #1b5e20;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.home-hero__btn:hover {
+  background: #f5f5f5;
+  transform: translateY(-1px);
+}
+
+.home-welcome {
+  flex: 1;
+  background: #fff;
+  padding: 56px 32px 72px;
+}
+
+.home-welcome__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.home-welcome__brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.home-welcome__logo-wrap {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #43a047, #2e7d32);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 24px rgba(46, 125, 50, 0.35);
+}
+
+.home-welcome__logo {
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+}
+
+.home-welcome__brand-name {
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  color: #2e7d32;
+}
+
+/* Features: green banner + gray cards grid */
+.home-features {
+  flex: 0 0 auto;
+}
+
+.home-features__banner {
+  background: linear-gradient(135deg, #43a047 0%, #2e7d32 50%, #2e7d32 100%);
+  padding: 56px 24px 48px;
+  text-align: center;
+}
+
+.home-features__banner-title {
+  margin: 0 0 16px;
+  font-size: clamp(1.35rem, 4vw, 2rem);
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.03em;
+}
+
+.home-features__banner-text {
+  margin: 0 auto;
+  max-width: 560px;
+  font-size: clamp(0.95rem, 2vw, 1.08rem);
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.95);
+  font-weight: 500;
+}
+
+.home-features__content {
+  background: #e8eaed;
+  padding: 48px 24px 64px;
+}
+
+.home-features__heading {
+  margin: 0 0 32px;
+  text-align: center;
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #2e7d32;
+  letter-spacing: 0.02em;
+}
+
+.home-features__grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.home-feature-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 22px 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  text-align: center;
+}
+
+.home-feature-card__title {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  font-weight: 800;
+  color: #2e7d32;
+  letter-spacing: 0.02em;
+}
+
+.home-feature-card__text {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: #6b7280;
+}
+
+.home-contacts {
+  background: #f9fafb;
+  padding: 40px 32px 56px;
+  text-align: center;
+  border-top: 1px solid #e5e7eb;
+}
+
+.home-contacts__title {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #2e7d32;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.home-contacts__text {
+  margin: 0 auto;
+  max-width: 560px;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: #6b7280;
+}
+
+@media (min-width: 1200px) {
+  .home-features__grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .home-welcome__inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .home-welcome__text {
+    text-align: center;
+  }
+}
