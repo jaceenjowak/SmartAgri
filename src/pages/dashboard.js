@@ -2,8 +2,8 @@ import React, { useEffect, useState, useRef } from "react";
 import { initializeApp } from "firebase/app";
 import { getDatabase } from "firebase/database";
 import Chart from "chart.js/auto";
+import SiteNav from "../components/SiteNav";
 import "./dashboard.css";
-import logo from "../logo.svg";
 
 const firebaseConfig = {
   databaseURL:
@@ -176,29 +176,7 @@ export default function Dashboard() {
 
   return (
     <div className="dashboard">
-      <header className="dashboard-header">
-        <div className="dashboard-header__brand">
-          <div className="dashboard-header__logo-wrap">
-            <img src={logo} alt="" className="dashboard-header__logo" />
-          </div>
-          <span className="dashboard-header__title">
-            SmartAgri Farm Dashboard
-          </span>
-        </div>
-        <nav className="dashboard-header__nav">
-          <a href="/">Home</a>
-          <a href="/#features">Features</a>
-          <a href="/#about">About</a>
-          <a href="/#contacts">Contact</a>
-          <button
-            type="button"
-            className="dashboard-header__avatar"
-            aria-label="Account"
-          >
-            <span className="dashboard-header__avatar-inner">👤</span>
-          </button>
-        </nav>
-      </header>
+      <SiteNav showAuthLinks={false} />
 
       <main className="dashboard-main">
         <section className="dashboard-welcome">
